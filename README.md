@@ -26,8 +26,8 @@ This is a simple trading bot with a GUI for interacting with the Binance Futures
     -   Create a file named `.env` in the root of the project.
     -   Add your Binance Testnet API keys to this file in the following format:
         ```
-        API_KEY="YOUR_TESTNET_API_KEY_HERE"
-        API_SECRET="YOUR_TESTNET_SECRET_KEY_HERE"
+        API_KEY=" "
+        API_SECRET=" "
         ```
 
 4.  **Run the application:**
