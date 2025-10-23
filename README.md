@@ -32,5 +32,5 @@ This is a simple trading bot with a GUI for interacting with the Binance Futures
 
 4.  **Run the application:**
     ```bash
-    python your_script_name.py
+    python int_assmt_prog.py
     ```
