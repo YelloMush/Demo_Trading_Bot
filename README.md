@@ -13,8 +13,8 @@ This is a simple trading bot with a GUI for interacting with the Binance Futures
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repo-url>
-    cd <your-repo-folder>
+    git clone https://github.com/YelloMush/Demo_Trading_Bot.git
+    cd Demo_Trading_Bot
     ```
 
 2.  **Install the required libraries:**
